@@ -1,6 +1,6 @@
 # Auralis Flow
 
-> Protótipo desenvolvido no Hackathon SEBRAE 2025 — Anápolis, GO
+> Protótipo desenvolvido no Hackathon UniEvangélica (SEBRAE), em junho de 2026 — Anápolis, GO
 
 ## Sobre o projeto
 
@@ -21,7 +21,7 @@ Este repositório contém as telas apresentadas no pitch do hackathon.
 
 ## Equipe
 
-Desenvolvido em equipe durante o Hackathon SEBRAE 2025.
+Desenvolvido em equipe durante o Hackathon UniEvangélica (SEBRAE), em junho de 2026.
 
 ## Status
 
